@@ -3,6 +3,16 @@
   "main": "worker.js",
   "compatibility_date": "2026-12-02",
   "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "mohammadjunaid.site",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.mohammadjunaid.site",
+      "custom_domain": true
+    }
+  ],
   "kv_namespaces": [
     {
       "binding": "BLOG_CONTENT",
