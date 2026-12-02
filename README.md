@@ -1,34 +1,11 @@
 # Epochwoven
 
-Independent documentary journal. [Live website](https://epochwoven.mohammadjunaidratherpaymentgat.workers.dev).
+[Live site](https://epochwoven.mohammadjunaidratherpaymentgat.workers.dev) · [Publishing guide](blog/_README.md)
 
-## Source structure
+Write articles in `blog/` with JSON front matter using `_template.md`. Commit to main to publish automatically on the live Worker. The Worker reads public GitHub files and caches them; no per-article deploy. Current limit: 40 article files. Drafts are public on GitHub, even when hidden from the site.
 
-- `worker.js`: complete source of the currently deployed standalone Cloudflare Worker, including embedded assets.
-- `wrangler.jsonc`: configuration for the live Worker.
-- `nextjs/`: separate Next.js App Router implementation of the same journal with components, routes, styles, article data and logo assets. Not yet build-tested or deployed.
-- `LICENSE`: MIT software license.
-- `CONTENT-LICENSE.md`: separate article and brand attribution policy.
+## Development
 
-## Existing Worker
+`npm install` and `npm run dev` for the Worker. `npm run deploy` after Cloudflare authentication. The separate Next.js source in `nextjs/` uses the same blog files at build time; run `cd nextjs && npm install && npm run build`. Next.js preview requires a rebuild for updates.
 
-```sh
-npm install
-npm run dev
-```
-
-To deploy to the authenticated Cloudflare account, use `npx wrangler login` and `npm run deploy`. This targets the `epochwoven` Worker.
-
-## Next.js implementation
-
-```sh
-cd nextjs
-npm install
-npm run dev
-```
-
-Build with `npm run build`. This creates a static export in `out/`. The supplied Wrangler configuration uses a distinct Worker name (`epochwoven-next-preview`) to avoid replacing the existing live site during testing. Run `npm run deploy` after a successful build if you want to deploy that preview. The production site URL used for sharing and metadata is set in `nextjs/lib/site.js`.
-
-## License
-
-The software is MIT-licensed. Editorial content and branding are excluded; see [CONTENT-LICENSE.md](CONTENT-LICENSE.md). No credentials are committed.
+Software: MIT. Editorial content and brand: see CONTENT-LICENSE.md.
