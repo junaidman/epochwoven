@@ -1,0 +1,1 @@
+export default function Header(){return <header className="top"><a className="brand" href="/" aria-label="Epochwoven home"><img alt="Epochwoven emblem" src="/header-logo.webp" width="68" height="68"/></a><nav className="nav" aria-label="Main"><a href="/#archive">Articles</a><a href="/#about">About</a></nav></header>;}

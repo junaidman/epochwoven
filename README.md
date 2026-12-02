@@ -1,22 +1,34 @@
 # Epochwoven
 
-Independent documentary journal exploring history, science and human stories.
+Independent documentary journal. [Live website](https://epochwoven.mohammadjunaidratherpaymentgat.workers.dev).
 
-[Live website](https://epochwoven.mohammadjunaidratherpaymentgat.workers.dev)
+## Source structure
 
-This repository contains the current deployed standalone Cloudflare Worker implementation, not the earlier Next.js prototype. Logos are embedded in the Worker source. Features include article search, article-specific metadata, sharing, Terms of Use and Privacy Policy.
+- `worker.js`: complete source of the currently deployed standalone Cloudflare Worker, including embedded assets.
+- `wrangler.jsonc`: configuration for the live Worker.
+- `nextjs/`: separate Next.js App Router implementation of the same journal with components, routes, styles, article data and logo assets. Not yet build-tested or deployed.
+- `LICENSE`: MIT software license.
+- `CONTENT-LICENSE.md`: separate article and brand attribution policy.
 
-## Development
+## Existing Worker
 
 ```sh
 npm install
 npm run dev
 ```
 
-## Deployment
+To deploy to the authenticated Cloudflare account, use `npx wrangler login` and `npm run deploy`. This targets the `epochwoven` Worker.
 
-Authenticate with Cloudflare (`npx wrangler login`) and run `npm run deploy`. The configuration targets the `epochwoven` Worker in the authenticated account. No credentials are included.
+## Next.js implementation
 
-## Content reuse
+```sh
+cd nextjs
+npm install
+npm run dev
+```
 
-Articles may be used as research sources with visible Epochwoven attribution in videos. See the [Terms of Use](https://epochwoven.mohammadjunaidratherpaymentgat.workers.dev/terms) for details. Public source visibility does not by itself grant a software license.
+Build with `npm run build`. This creates a static export in `out/`. The supplied Wrangler configuration uses a distinct Worker name (`epochwoven-next-preview`) to avoid replacing the existing live site during testing. Run `npm run deploy` after a successful build if you want to deploy that preview. The production site URL used for sharing and metadata is set in `nextjs/lib/site.js`.
+
+## License
+
+The software is MIT-licensed. Editorial content and branding are excluded; see [CONTENT-LICENSE.md](CONTENT-LICENSE.md). No credentials are committed.
