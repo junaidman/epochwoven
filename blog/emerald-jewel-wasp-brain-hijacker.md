@@ -24,6 +24,8 @@ Over the past three decades, neurobiologists have turned this tiny hunter into o
 
 ## The Physics Problem: Why the Wasp Cannot Kill Its Prey
 
+![Approximate size comparison of wasp and cockroach](https://raw.githubusercontent.com/junaidman/epochwoven/main/images/jewel-wasp-size.webp)
+
 To understand why *Ampulex compressa* evolved such a hauntingly precise neural weapon, you first have to look at basic physics. The wasp's preferred host is the **American cockroach (*Periplaneta americana*)**, an adult insect measuring roughly **38 millimeters**—nearly **twice the length** and several times the body mass of the hunter.
 
 Most solitary hunting wasps solve the provisioning problem by paralyzing or killing their prey and flying it back to a nest. For the emerald jewel wasp, that strategy is physically impossible. A two-centimeter wasp simply cannot generate the aerodynamic lift to carry a heavy, thrashing cockroach through the air, nor can it drag a dead or rigidly paralyzed carcass across rough forest floor without exhausting itself or attracting ants and rival scavengers.
@@ -35,6 +37,8 @@ Evolution solved both problems in a single stroke. Rather than killing the cockr
 
 
 ## Surgical Precision: The Two-Sting Protocol
+
+![Illustration of the two-sting protocol and neural targets](https://raw.githubusercontent.com/junaidman/epochwoven/main/images/jewel-wasp-two-stings.webp)
 
 An encounter between an emerald jewel wasp and an American cockroach unfolds with eerie speed and surgical discipline. The attack is executed in **two distinct stings**, each targeting a completely different part of the insect nervous system.
 
@@ -49,6 +53,7 @@ This first injection delivers fast-acting inhibitory compounds—including **gam
 The moment the front legs go slack, the wasp repositions its abdomen and slides its stinger through the soft neck membrane straight into the cockroach's head capsule. Using **radioactive venom tracking**, scientists proved that the wasp does not flood the head randomly. Instead, the stinger actively probes inside the skull until it locates two exact microscopic targets: the **supraesophageal ganglion** (near the **central complex**, the brain's navigation and motor-initiation hub) and the **subesophageal ganglion (SEG)**.
 
 How does the wasp find a structure smaller than a grain of sand inside an opaque exoskeleton? Scanning electron microscopy revealed that the tip of the jewel wasp's stinger is lined with **mechanosensory and chemosensory sensilla**. The wasp literally *feels* the dense texture and chemical signature of the brain tissue through its stinger. When researchers surgically removed a cockroach's brain before an attack, the wasp probed inside the empty head capsule far longer than usual—searching in vain for the target it could sense was missing.
+
 
 
 ## Inside the Venom Cocktail: Grooming, Octopamine, and Hypokinesia
@@ -70,6 +75,8 @@ Electrophysiology shows that the venom suppresses firing in the **subesophageal 
 
 ## The Leash and the Underground Tomb
 
+![Illustration of the wasp leading its host toward a burrow](https://raw.githubusercontent.com/junaidman/epochwoven/main/images/jewel-wasp-living-leash.webp)
+
 Once the wasp returns from scouting a dark crevice or soil burrow, the strangest stage of the hunt begins. Standing face-to-face with the docile cockroach, the emerald jewel wasp **chews both of the cockroach's antennae cleanly in half**. The roach does not resist. The wasp drinks a small meal of **hemolymph** (insect blood) oozing from the severed antennal stumps—replenishing its own energy while gauging that its venom has taken full effect.
 
 Next, the wasp grips one of the remaining antennal stubs firmly in its mandibles and begins walking backward. Responding to the gentle tug, the cockroach—twice the wasp's size and physically capable of overpowering it—docilely follows step by step straight into the dark burrow.
@@ -77,6 +84,8 @@ Next, the wasp grips one of the remaining antennal stubs firmly in its mandibles
 Inside the chamber, the wasp deposits a single **2-millimeter pearly white egg**, gluing it precisely onto the **coxa (upper leg segment)** of one of the cockroach's middle legs—a spot carefully chosen so the roach cannot reach it. The wasp then exits the burrow and methodically **seals the entrance with pebbles, twigs, and grains of soil**. The barricade is not there to trap the zombie cockroach inside—the roach has no desire to leave anyway. It is built to **keep ants and other rival predators out**, protecting the helpless living host and the single egg attached to its leg.
 
 ## Day 1 to Emergence: Eaten Alive From Within
+
+![Illustration of larval feeding, cocoon and emergence](https://raw.githubusercontent.com/junaidman/epochwoven/main/images/jewel-wasp-lifecycle.webp)
 
 Sealed in pitch darkness, the final act unfolds on a grim biological clock:
 
