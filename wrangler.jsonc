@@ -2,5 +2,19 @@
   "name": "epochwoven",
   "main": "worker.js",
   "compatibility_date": "2026-12-02",
-  "workers_dev": true
+  "workers_dev": true,
+  "kv_namespaces": [
+    {
+      "binding": "BLOG_CONTENT",
+      "id": "e803a7678dec4fcb8e10f0cd7dfc8e4f"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "*/5 * * * *"
+    ]
+  },
+  "observability": {
+    "enabled": true
+  }
 }
