@@ -26,5 +26,15 @@
   },
   "observability": {
     "enabled": true
-  }
+  },
+  "ratelimits": [
+    {
+      "name": "LATEST_BLOG_LIMIT",
+      "namespace_id": "2026120401",
+      "simple": {
+        "limit": 30,
+        "period": 60
+      }
+    }
+  ]
 }
