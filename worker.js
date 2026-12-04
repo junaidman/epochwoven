@@ -42,7 +42,18 @@ export default {
  async scheduled(event,env,ctx){await syncBlog(env)},
  async fetch(req,env,ctx){
   if(req.method!=='GET'&&req.method!=='HEAD')return new Response('Method not allowed',{status:405,headers:{Allow:'GET, HEAD'}});
-  const u=new URL(req.url);if(u.hostname!=='mohammadjunaid.site'||u.protocol!=='https:'){return Response.redirect(origin+u.pathname+u.search,301)}const path=u.pathname.replace(/\/$/,'')||'/';const cacheable=seoPaths.has(path)||path==='/'||path==='/blog'||path==='/terms'||path==='/privacy'||path==='/header-logo.webp'||path==='/logo.jpg'||/^\/articles\/[a-z0-9-]{1,180}$/.test(path);
+  const u=new URL(req.url);if(u.hostname!=='mohammadjunaid.site'||u.protocol!=='https:'){return Response.redirect(origin+u.pathname+u.search,301)}const path=u.pathname.replace(/\/$/,'')||'/';if(path==='/blog/latest'){
+   const json=(data,status=200,extra={})=>new Response(req.method==='HEAD'?null:JSON.stringify(data),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','Access-Control-Allow-Origin':'*','X-Content-Type-Options':'nosniff',...extra}});
+   try{
+    const ip=req.headers.get('CF-Connecting-IP')||'unknown';
+    const {success}=await env.LATEST_BLOG_LIMIT.limit({key:'blog-latest:'+ip});
+    if(!success)return json({error:'Rate limit exceeded'},429,{'Retry-After':'60'});
+    const latest=(await loadBlog(env))[0];
+    if(!latest)return json({error:'No published articles'},404);
+    return json({url:articleUrl(latest)});
+   }catch(e){console.warn('Latest blog API',String(e));return json({error:'Service temporarily unavailable'},503)}
+  }
+  const cacheable=seoPaths.has(path)||path==='/'||path==='/blog'||path==='/terms'||path==='/privacy'||path==='/header-logo.webp'||path==='/logo.jpg'||/^\/articles\/[a-z0-9-]{1,180}$/.test(path);
   const key=new Request(u.origin+path+'?cache=epochwoven-v5-privacy');
   let response;
   if(cacheable){try{response=await caches.default.match(key)}catch(e){console.warn('Cache read',String(e))}}
