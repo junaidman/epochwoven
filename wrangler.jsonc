@@ -20,9 +20,7 @@
     }
   ],
   "triggers": {
-    "crons": [
-      "*/5 * * * *"
-    ]
+    "crons": []
   },
   "observability": {
     "enabled": true
@@ -36,5 +34,13 @@
         "period": 60
       }
     }
-  ]
+  ],
+  "build": {
+    "command": "node scripts/build-blog.mjs",
+    "watch_dir": [
+      "blog",
+      "scripts",
+      "worker.js"
+    ]
+  }
 }

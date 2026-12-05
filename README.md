@@ -2,7 +2,7 @@
 
 [Live site](https://epochwoven.mohammadjunaidratherpaymentgat.workers.dev) · [Publishing guide](blog/_README.md)
 
-Write articles in `blog/` with JSON front matter using `_template.md`. Commit to main to publish automatically on the live Worker. The Worker reads public GitHub files and caches them; no per-article deploy. Current limit: 40 article files. Drafts are public on GitHub, even when hidden from the site.
+Write articles in `blog/` with JSON front matter using `_template.md`. Commit to main to publish automatically on the live Worker. Cloudflare Workers Builds deploys each push to main; Wrangler compiles the Markdown files directly into the Worker. Invalid published articles fail the build rather than replacing the live site. Drafts are public on GitHub, even when hidden from the site.
 
 ## Development
 
