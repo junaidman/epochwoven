@@ -3,7 +3,7 @@
   "slug": "rabies-why-vaccine-cant-save-you-after-symptoms",
   "title": "Why Rabies Kills Nearly 100% Once Symptoms Start—Even Though a Vaccine Exists",
   "description": "Inside the bullet-shaped virus that hijacks your nerve transport rails, hides behind the blood-brain barrier, and why washing a bite for 15 minutes and getting vaccinated the same day wins the race.",
-  "thumbnail": "",
+  "thumbnail": "https://raw.githubusercontent.com/junaidman/epochwoven/refs/heads/main/thumbnails/file_000000005f8c8211800a7ee63c8544a3.png",
   "date": "2026-12-05",
   "category": "Human Body",
   "author": "Epochwoven",
